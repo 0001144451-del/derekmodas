@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Derek Modas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Derek Modas</h1>
+    <nav>
+      <ul>
+        <li><a href="#home">Início</a></li>
+        <li><a href="#produtos">Produtos</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home" class="banner">
+    <h2>Bem-vindo à Derek Modas</h2>
+    <p>Estilo e qualidade em um só lugar.</p>
+  </section>
+
+  <section id="produtos">
+    <h2>Nossos Produtos</h2>
+    <div class="produtos-grid">
+      <div class="produto">
+        <img src="img/camisa.jpg" alt="Camisa">
+        <h3>Camisa Estilosa</h3>
+        <p>R$ 89,90</p>
+      </div>
+      <div class="produto">
+        <img src="img/vestido.jpg" alt="Vestido">
+        <h3>Vestido Elegante</h3>
+        <p>R$ 149,90</p>
+      </div>
+      <div class="produto">
+        <img src="img/jaqueta.jpg" alt="Jaqueta">
+        <h3>Jaqueta Moderna</h3>
+        <p>R$ 199,90</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="sobre">
+    <h2>Sobre Nós</h2>
+    <p>
+      A <strong>Derek Modas</strong> é uma loja focada em oferecer roupas modernas e confortáveis,
+      trazendo as últimas tendências da moda para você.
+    </p>
+  </section>
+
+  <section id="contato">
+    <h2>Fale Conosco</h2>
+    <form>
+      <input type="text" placeholder="Seu nome" required>
+      <input type="email" placeholder="Seu email" required>
+      <textarea placeholder="Sua mensagem"></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Derek Modas - Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
